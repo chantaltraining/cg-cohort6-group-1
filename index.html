@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project- World Wonders Game</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>World Wonders Game</h1>
+        <p>Explore The World!</p>
+    </header>
+    <main>
+
+        <section id="opening-page">
+            <img id="opening-image" src="./assets/images/world.png" alt="world wonders">
+
+            <p><b>Discover The World!</b></p>
+
+            <div id="loading-container">
+                <div id="loading-bar"></div>
+            </div>
+
+
+        </section>
+
+        <!--landing page-->
+
+        <section id="landing-page">
+
+            <h2>Welcome to World Wonders!</h2>
+            <p>"Greetings, Explorer!  Your journey around the world starts here. Do you have what it takes to become a
+                Master Explorer?"</p>
+
+
+
+            
+            <p> Look at the pictures and identify them , test how much you know about the world!</p>
+            
+
+
+            <h3>How to play</h3>
+
+
+            <p>
+                Look at the pictures, identify the landmarks, and test how much you really know about the world!
+                Put your knowledge to the test and see how many you can recognize.
+            </p>    
+
+            <h3>ARE YOU A WORLD EXPLORER?</h3>
+                <p> <img src="./assets/images/world emoji.jpg" width="40" height="30" alt=""> 3 Exciting Levels</p>
+                <p> <img src="./assets/images/trophy emoji.jpg" width="30" height="30" alt=""> Countless Discoveries</p>
+                <p> <img src="./assets/images/star emoji.jpg" width="30" height="30" alt=""> Test Your Knowledge</p>
+                <p> <img src="./assets/images/bullseye emoji.jpg" width="30" height="30" alt=""> 5 Attempts Per Picture</p>
+                <p> Only the best explorers will conquer all three levels!</p>
+        
+                 
+
+            <h3> Game Rules</h3>
+
+            <p>1. You have 5 attempts for each picture.</p>
+            <p>2. A hint will appear after 3 incorrect attempts.</p>
+            <p>3. Enter your answer and click Submit.</p>
+            <p>4. Complete all the questions to unlock the next level.</p>
+            <p>5. Target score is 200 points, each correct answer is worth 10 points.</p>
+            <p>6. Beat the timer of 1 minute per question.</p>
+
+
+        <h3>Game Levels</h3>
+
+            <p>Level 1: Seven Wonders of the World (7 rounds)</p>
+            <p>Level 2: Flags of the World (10 rounds)</p>
+            <p>Level 3: Final - World Attractions (12 rounds)</p>
+
+            <button type="button" id="start"><b>Start Your Adventure!</b></button>
+            <button type="button" id="continue">Continue Game</button>
+            <button type="button" id="exit">Exit Game</button>
+
+
+        </section>
+
+        <!--Level 1 -->
+  
+        <section id="game-page">
+
+            <!--timer and score-->
+            <div class="timer-container">
+                 <p id="timer">Time: 01:00</p>
+                 <p id="score">Score:0</p>
+                
+            </div>
+             <p id="lose-message">You lose,level restarting!</p>
+
+            <h2 id="level-one-title">Level 1: Seven Wonders of the World</h2>
+
+            <p>Discover the Seven Wonders of the World. Can you recognise them all?</p>
+
+            <h3 id="round">Round 1 of 7</h3>
+           
+            <img id="china" src="./assets/images/great-wall.png" alt="Great Wall of China">
+
+            <div>
+
+                <label for="answer">Enter your answer:</label>
+
+                <input type="text" id="answer" placeholder="Answer">
+
+                <button type="button" id="submit">Submit</button>
+
+
+            </div>
+
+            <p id="feedback-one"></p>
+
+            <p id="attempts-one">Attempts remaining: 5</p>
+
+            <p id="hint-one"></p>
+
+            <button type="button" id="restart-one">Restart Level</button>
+            <button type="button" class="homeButton">Home</button>
+
+        </section>
+
+
+        <!-- Level 1 complete -->
+
+        <section id="level-one-complete">
+
+            <h2>Congratulations!</h2>
+
+            <p>You have completed Level 1</p>
+
+        <p>Your score is <span id="final-score-one">0</span></p>
+
+            <button type="button" id="start-level-two"> Level 2</button>
+            <button type="button" class="homeButton">Home</button>
+
+        </section>
+
+
+  <!-- level 2 FLAGS OF THE WORLD -->
+        <section id="level-two">
+
+            <!-- timer and score -->
+            <div class="timer-container">
+                 <p id="timer-two">Time: 01:00</p>
+                 <p id="score-two">Score:0</p>
+                
+            </div>
+             <p id="lose-message-two">You lose,level restarting!</p>
+
+            <h2 id="level-two-title">Flags of the World</h2>
+
+            <p>Look at the flag and identify the country it represents.</p>
+
+            <h3 id="round-two">Round 1 of 10</h3>
+
+            <img id="flag-image" src="./assets/images/South-Africa.jpg" alt="South African flag">
+
+            <div>
+                <label for="answer-two">Enter your answer:</label>
+
+                <input type="text" id="answer-two" placeholder="Answer">
+
+                <button type="button" id="submit-two">Submit</button>
+            </div>
+
+            <p id="feedback-two"></p>
+
+            <p id="attempts-two">Attempts remaining: 5</p>
+
+            <p id="hint-two"></p>
+
+            <button type="button" id="restart-two">Restart Level</button>
+            <button type="button" class="homeButton">Home</button>
+
+        </section>
+
+        <!-- level 2 complete-->
+
+        <section id="level-two-complete">
+
+            <h2>Congratulations!</h2>
+
+            <p>You have completed Level 2!</p>
+
+            <p>Your score is <span id="final-score-two">0</span></p>
+
+            <p>Are you ready for your final part of the journey with level 3!</p>
+
+            <button type="button" id="start-level-three"> Level 3</button>
+            <button type="button" class="homeButton">Home</button>
+
+        </section>
+
+        <!--Level 3-->
+
+        <section id="level-three">
+            <!--timer and score-->
+            <div class="timer-container">
+                 <p id="timer-three">Time: 01:00</p>
+                 <p id="score-three">Score:0</p>
+                
+            </div>
+             <p id="lose-message-three">You lose,level restarting!</p>
+
+            <h2 id="level-three-title">Level 3: World Attractions</h2>
+
+            <p>Explore famous landmarks and attractions around the world.</p>
+
+            <h3 id="round-three">Round 1 of 12</h3>
+
+            <img id="landmark" src="./assets/images/Statue_of_Liberty.jpg" alt="Statue of liberty">
+
+            <div>
+
+                <label for="answer-three">Enter your answer:</label>
+
+                <input type="text" id="answer-three" placeholder="Answer">
+
+                <button type="button" id="submit-three">Submit</button>
+
+            </div>
+
+            <p id="feedback-three"></p>
+
+            <p id="attempts-three">Attempts remaining: 5</p>
+
+            <p id="hint-three"></p>
+
+            <button type="button" id="restart-three">Restart Level</button>
+            <button type="button" class="homeButton">Home</button>
+
+        </section>
+
+
+        <!-- Final- Level 3 complete -->
+
+        <section id="level-three-complete">
+
+            <!--winner message-->
+
+            <div id="winner-message">
+                <h2 id="final-congrats"> Congratulations Master Explorer!</h2>
+                <h2> You Win!</h2>
+                <img src="./assets/images/trophy.png"width="130" height="130" alt="Trophy">
+
+                <p>All three levels are successfully completed! </p>
+                <p>View your final score below</p>
+                <img src="./assets/images/party.png" width="130" height="130"alt="Party">
+
+                <p id="winner-score">0</p>
+
+
+            </div>
+            <!--loser message-->
+            <div id="loser-message">
+
+                <h2> Game over!</h2>
+                <img src="./assets/images/game-over.png" width="130" height="130" alt="Game Over">
+
+                <p>You failed to reach the required target score .</p> 
+                <p>Better luck next time!</p>
+                <img src="./assets/images/smile.png" width="100" height="100" alt="Smile">, 
+                <p> View your final score below </p>
+
+                <p id="loser-score">0</p>
+
+                <p>Minimum score required: 200</p>
+
+
+            </div>
+
+            <button type="button" class="homeButton">Home</button>
+
+        </section>
+    
+    </main>
+
+    <footer>
+        <p>World Wonders Game &copy; 2026</p>
+    </footer>
+
+
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

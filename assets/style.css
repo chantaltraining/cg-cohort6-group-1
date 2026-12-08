@@ -1,0 +1,472 @@
+/* WORLD WONDERS GAME*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial;
+    background-color:rgb(247, 233, 78);
+    color: #242323;
+    text-align: center;
+    min-height: 100vh;
+}
+
+/*----------HEADER------------*/
+
+header{
+    background-color: #1e88e5;
+    color: white;
+    padding: 28px 15px 22px;
+    box-shadow: 0 4px 10px #00000033;
+}
+
+header h1{
+    font-size: 38px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+header p{
+    color: #ffebeb;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 6px;
+}
+
+footer{
+    background-color: #1e88e5;
+    color: white;
+    padding: 14px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+/*-----------------------ALL SECTIONS------------*/
+
+section{
+    background: white;
+    max-width: 620px;
+    margin: 25px auto;
+    padding: 28px 22px;
+    border-radius: 22px;
+    border: 3px solid #1e88e5;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+h2{
+    color: #1e88e5;
+    font-size: 20px;
+    margin: 15px 0 8px;
+}
+
+p{
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 8px 0;
+}
+
+/*------------------LANDING PAGE------------------------*/
+
+#landing-page p:first-of-type{
+    font-weight: bold;
+    color: #1e88e5;
+}
+
+#game-page , #level-two , #level-three{
+    background-color: #bfe5f8;
+    
+}
+
+/*-------------------GAME IMAGES--------------*/
+
+#game-page img,#level-two img ,#level-three img{
+    width: 100%;
+    max-width: 460px;
+    height:auto;
+    max-height: 280px;
+    object-fit: contain;
+    border: 5px solid #ffc107;
+    border-radius: 12px;
+    margin: 15px 0;
+
+}
+
+/*-----------------ANSWER BOX----------*/
+
+label{
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 6px;
+    color: #1e88e5;
+}
+
+input[type="text"]{
+    width: 85%;
+    max-width: 400px;
+    padding: 13px;
+    font-size: 16px;
+    text-align: center;
+    border: 3px solid #1e88e5;
+    border-radius: 14px;
+    outline: none;
+    background: #f9f9f9;
+}
+
+input[type="text"]:focus{
+    border-color: #ffc107;
+    background: white;
+}
+
+/*-----------------BUTTONS--------------*/
+
+button{
+    border: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 6px 5px;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover{
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/*--------RED-----------*/
+
+#start,#start-level-two,
+#start-level-three ,#exit ,#continue{
+    background-color: #e53935;
+    font-size: 18px;
+    padding: 15px 35px;
+}
+
+/*----------BLUE----------*/
+
+#submit, #submit-two ,#submit-three{
+    background-color: #1e88e5;
+}
+
+/*----------YELLOW--------*/
+
+#restart-one, #restart-two, #restart-three, .homeButton{
+    background-color: #ffc107;
+    color: #222;
+}
+
+/*------------------FEEDBACK & ATTEMPTS------------*/
+
+#feedback-one,#feedback-two , #feedback-three {
+
+    font-weight: bold;
+    font-size: 18px;
+    min-height: 24px;
+    margin-top: 12px;
+}
+
+#feedback-one.correct, #feedback-two.correct, #feedback-three.correct {
+    color: #00b894;
+}
+
+#feedback-one.wrong, #feedback-two.wrong, #feedback-three.wrong{
+    color: #d63031;
+}
+
+#attempts-one, #attempts-two , #attempts-three{
+    display: inline-block;
+    background-color: #ffeb3b;
+    border: 2px solid #ffc107;
+    padding: 7px 16px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/*-------------LEVEL COMPLETE PAGE------------------*/
+
+#level-one-complete h2 ,#level-two-complete h2 ,#level-three-complete h2{
+    color: #1e88e5;
+    font-size: 34px;
+}
+
+#level-one-complete p, #level-two-complete p,#level-three-complete p{
+    font-size: 18px;
+}
+
+/*---------MOBILE---------------*/
+
+@media(max-width:600px){
+    header h1{
+        font-size: 28px;
+    }
+    section{
+        margin: 15px 10px;
+        padding: 20px 15px;
+    }
+    #game-page img,#level-two img ,#level-three img{
+        height: 210px;
+        width: 100%;
+    }
+    input[type="tex   t"]{
+        width: 100%;
+    }
+}
+
+/* opening page*/
+
+#opening-page {
+    background-color: #128af3;
+    color: white;
+    border: 3px solid #f8c838;
+    padding: 30px 20px;
+}
+
+#opening-image {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: 220px;
+    object-fit: contain;
+    margin: 15px auto;
+}
+
+#loading-container {
+    width: 100%;
+    height: 18px;
+    background-color: rgb(149, 145, 145);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+#loading-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #ffc107;
+    border-radius: 20px;
+    animation: loading 4s linear forwards;
+}
+
+@keyframes loading {
+    from {   
+        width:0%;
+    } to {
+    width: 100%;
+    }
+}
+
+
+#loading-text {
+    color: #ffdf4d;
+    font-weight: bold;
+}
+
+/* hide pages*/
+#landing-page,#game-page,#level-one-complete,#level-two,#level-two-complete,#level-three,#level-three-complete {
+    display: none;
+}
+/*timer */
+
+.timer-container {
+    display: block;
+    text-align: center;
+    margin: 15px auto;
+}
+#timer, #timer-two , #timer-three {
+    display: inline-block;
+    background-color: #2aacf7;
+    color: #fbf7f7;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 12px;
+    min-width: 150px;
+}
+
+/*lose message*/
+
+#lose-message, #lose-message-two , #lose-message-three {
+    display: none;
+    text-align: center;
+    color: #f84441;
+    background-color: #fbf7f7;
+    border: 3px solid #1e88e5;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px;
+    margin: 12px auto;
+    border-radius: 11px;
+    width: 120px;
+
+} 
+
+
+/*final results*/
+#winner-message {
+    display: none;
+    background-color:white;
+    color:green;
+   /* border: 3px solid #1e88e5;*/
+    border-radius: 11px;
+    text-align: center;
+    font-size: 6px;
+    font-weight: bold;
+    padding: 12px;
+    margin: 12px auto;
+    width: 120px;
+   
+}
+
+ #loser-message{
+    display: none;
+    background-color:white;
+    color:red;
+    /*border: 3px solid #1e88e5;*/
+    border-radius: 11px;
+    text-align: center;
+    font-size: 6px;
+    font-weight: bold;
+    padding: 12px;
+    margin: 12px auto;
+    width: fit-content;
+ }
+
+/*winning animation*/
+
+#final-congrats {
+    animation: celebrate 2s infinite;
+}
+
+@keyframes celebrate {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/*final score*/
+#score,#score-two , #score-three {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 12px auto;
+    text-align: center;
+    color:#1e88e5;
+}
+
+#winner-score , #loser-score {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 18px;
+}
+
+/* score animation*/
+#winner-score , #loser-score {
+    animation: pulse 1s infinite ease-in-out;
+    font-size: 300px;
+    color:#088d08;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+#level-one-complete h2{
+    font-size: 44px;
+    font-weight: 900;
+    text-align: center;
+    color: #0090e0;
+    text-shadow: 0 3px 0 #ffff, 0 6px 12px rgba(0,144,231,0.35);
+    margin: 0 0 8px 0;
+    line-height: 1.1;
+    animation: congratsPopUp 1s ease-out both;
+}
+
+@keyframes congratsPopUp{
+    0%{
+        transform: scale(0) translateY(30px);
+        opacity: 0;
+    }
+    60%{
+        transform: scale(1.25) translateY(1.25);
+        opacity: 1;
+    }
+    80%{
+        transform: scale(0.95) translateY(2px);
+    }
+    100%{
+        transform: scale(1) translateY(0);
+        opacity: 1;
+    }
+}
+    
+ #level-two-complete h2{
+    font-size: 44px;
+    font-weight: 900;
+    text-align: center;
+    color: #0090e0;
+    text-shadow: 0 3px 0 #ffff, 0 6px 12px rgba(0,144,231,0.35);
+    margin: 0 0 8px 0;
+    line-height: 1.1;
+    animation: congratsPopUp 1s ease-out both;
+}
+
+@keyframes congratsPopUp{
+    0%{
+        transform: scale(0) translateY(30px);
+        opacity: 0;
+    }
+    60%{
+        transform: scale(1.25) translateY(1.25);
+        opacity: 1;
+    }
+    80%{
+        transform: scale(0.95) translateY(2px);
+    }
+    100%{
+        transform: scale(1) translateY(2px);
+        opacity: 1;
+    }
+}
+
+#level-three-complete h2{
+    font-size: 44px;
+    font-weight: 900;
+    text-align: center;
+    color: #0090e0;
+    text-shadow: 0 3px 0 #ffff, 0 6px 12px rgba(0,144,231,0.35);
+    margin: 0 0 8px 0;
+    line-height: 1.1;
+    animation: congratsPopUp 1s ease-out both;
+}
+
+@keyframes congratsPopUp{
+    0%{
+        transform: scale(0) translateY(30px);
+        opacity: 0;
+    }
+    60%{
+        transform: scale(1.25) translateY(1.25);
+        opacity: 1;
+    }
+    80%{
+        transform: scale(0.95) translateY(2px);
+    }
+    100%{
+        transform: scale(1) translateY(2px);
+        opacity: 1;
+    }
+} 
+
+
+
+
+
+
